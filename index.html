@@ -1,7 +1,120 @@
-<!DOCTPE html>
-<html>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Arjan Shala | Angehender Fachinformatiker</title>
+   <style>
+       body {
+           font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+           background: linear-gradient(135deg, #090d16 0%, #162238 100%);
+           color: #f8fafc;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           min-height: 100vh;
+           margin: 0;
+           padding: 20px;
+       }
+       .card {
+           background: rgba(30, 41, 59, 0.85);
+           border: 1px solid #38bdf8;
+           border-radius: 20px;
+           padding: 40px;
+           max-width: 560px;
+           box-shadow: 0 0 35px rgba(56, 189, 248, 0.2);
+       }
+       .status {
+           display: inline-block;
+           background: rgba(16, 185, 129, 0.15);
+           color: #34d399;
+           border: 1px solid #34d399;
+           padding: 6px 14px;
+           border-radius: 20px;
+           font-size: 13px;
+           font-weight: bold;
+       }
+       h1 { margin: 18px 0 6px; font-size: 34px; letter-spacing: -0.5px; }
+       h2 { color: #38bdf8; font-size: 18px; margin-top: 0; font-weight: 500; }
+       p { color: #cbd5e1; line-height: 1.6; font-size: 15px; }
+       .skills { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+       .skill {
+           background: #0f172a;
+           border: 1px solid #334155;
+           color: #e2e8f0;
+           padding: 8px 14px;
+           border-radius: 10px;
+           font-size: 14px;
+           transition: 0.2s;
+       }
+       .skill:hover {
+           border-color: #38bdf8;
+           color: #38bdf8;
+           transform: translateY(-2px);
+       }
+       .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+       .btn-primary {
+           background: #38bdf8;
+           color: #090d16;
+           text-decoration: none;
+           font-weight: bold;
+           padding: 12px 22px;
+           border-radius: 10px;
+           border: none;
+           cursor: pointer;
+           font-size: 15px;
+       }
+       .btn-secondary {
+           background: transparent;
+           color: #f8fafc;
+           border: 1px solid #475569;
+           padding: 12px 22px;
+           border-radius: 10px;
+           cursor: pointer;
+           font-size: 15px;
+       }
+       .btn-secondary:hover { border-color: #38bdf8; color: #38bdf8; }
+       #info-box {
+           display: none;
+           margin-top: 20px;
+           padding: 15px;
+           background: #0f172a;
+           border-left: 4px solid #38bdf8;
+           border-radius: 8px;
+           font-size: 14px;
+           color: #e2e8f0;
+       }
+   </style>
+</head>
 <body>
-<h1>Hallo,ich bin Arjan!</h1>
-<p>Mein erstes IT-Projekt für mein Fachinfomatiker-Praktium.</p<
+   <div class="card">
+       <span class="status">● Offen für ein IT-Praktikum</span>
+       <h1>Arjan Shala</h1>
+       <h2>Angehender Fachinformatiker | NRW</h2>
+       <p>Hallo! Ich begeistere mich für Software, Netzwerke und moderne IT-Systeme. Diese Seite habe ich selbst erstellt und über GitHub veröffentlicht, um erste praktische Erfahrungen für mein Praktikum zu sammeln.</p>
+
+       <div class="skills">
+           <span class="skill">💻 HTML5 & CSS3</span>
+           <span class="skill">🚀 Git & GitHub</span>
+           <span class="skill">🔧 Hardware & PC-Aufbau</span>
+           <span class="skill">🌐 Netzwerk-Grundlagen</span>
+       </div>
+
+       <div class="buttons">
+           <a href="https://github.com" class="btn-primary">GitHub-Profil ansehen</a>
+           <button class="btn-secondary" onclick="zeigeInfo()">Warum Informatik?</button>
+       </div>
+
+       <div id="info-box">
+           <strong>Meine Motivation:</strong> Mich fasziniert es, technische Probleme zu lösen und eigene Ideen am Computer umzusetzen. In einem Praktikum möchte ich den Arbeitsalltag im IT-Team kennenlernen und aktiv mithelfen!
+       </div>
+   </div>
+
+   <script>
+       function zeigeInfo() {
+           var box = document.getElementById("info-box");
+           box.style.display = box.style.display === "block" ? "none" : "block";
+       }
+   </script>
 </body>
-</html> 
+</html>
